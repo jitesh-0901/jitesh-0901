@@ -141,7 +141,6 @@ I am a web developer and BCA student at **Karpagam Academy of Higher Education**
 | :--- | :--- | :--- | :--- |
 | **[Captrix-Software](https://github.com/jitesh-0901/Captrix-Software)** | Intelligent financial data evaluation and algorithmic analysis software | `Algorithms, Data Logic` | [**View Code ↗**](https://github.com/jitesh-0901/Captrix-Software) |
 | **[Logfly](https://github.com/jitesh-0901/Logfly)** | Software project & application | `TypeScript` | [**View Code ↗**](https://github.com/jitesh-0901/Logfly) |
-| **[Ovi-ma-2027](https://github.com/jitesh-0901/Ovi-ma-2027)** | Software project & application | `TypeScript` | [**View Code ↗**](https://github.com/jitesh-0901/Ovi-ma-2027) |
 | **[overx-ai-2203](https://github.com/jitesh-0901/overx-ai-2203)** | Ovicore-22/3 | `TypeScript` | [**View Code ↗**](https://github.com/jitesh-0901/overx-ai-2203) |
 | **[Love-with-feelings-](https://github.com/jitesh-0901/Love-with-feelings-)** | Software project & application | `TypeScript` | [**View Code ↗**](https://github.com/jitesh-0901/Love-with-feelings-) |
 | **[Atr-temp](https://github.com/jitesh-0901/Atr-temp)** | Software project & application | `TypeScript` | [**View Code ↗**](https://github.com/jitesh-0901/Atr-temp) |
@@ -158,11 +157,11 @@ I am a web developer and BCA student at **Karpagam Academy of Higher Education**
 > *⚡ Real-time activity synced live from GitHub events.*
 
 <!-- RECENT_ACTIVITY:START -->
-- 🔨 Pushed 1 commit to [**Ovi-ma-2027**](https://github.com/jitesh-0901/Ovi-ma-2027) &bull; *Dec 31, 2026*
 - 🔨 Pushed 1 commit to [**Logfly**](https://github.com/jitesh-0901/Logfly) &bull; *Jan 1, 2027*
 - 🔨 Pushed 1 commit to [**Captrix-Software**](https://github.com/jitesh-0901/Captrix-Software) &bull; *Jan 1, 2027*
-- ✨ Created branch [**Ovi-ma-2027**](https://github.com/jitesh-0901/Ovi-ma-2027) &bull; *Dec 31, 2026*
 - 🔨 Pushed 1 commit to [**Logfly**](https://github.com/jitesh-0901/Logfly) &bull; *Dec 29, 2026*
+- 🔨 Pushed 1 commit to [**Captrix-Software**](https://github.com/jitesh-0901/Captrix-Software) &bull; *Dec 24, 2026*
+- ✨ Created branch [**overx-ai-2203**](https://github.com/jitesh-0901/overx-ai-2203) &bull; *Dec 15, 2026*
 <!-- RECENT_ACTIVITY:END -->
 
 <br/>
@@ -175,17 +174,17 @@ I am a web developer and BCA student at **Karpagam Academy of Higher Education**
 
 <p align="center">
   <a href="https://github.com/jitesh-0901">
-    <img height="150" src="https://github-readme-stats.vercel.app/api?username=jitesh-0901&show_icons=true&theme=tokyonight&hide_border=false&bg_color=0D1117&border_color=30363D&title_color=FF2B12&icon_color=FF2B12&text_color=E6EDF3&t=1798863304513" alt="Jitesh P GitHub Stats" />
+    <img height="150" src="https://github-readme-stats.vercel.app/api?username=jitesh-0901&show_icons=true&theme=tokyonight&hide_border=false&bg_color=0D1117&border_color=30363D&title_color=FF2B12&icon_color=FF2B12&text_color=E6EDF3&t=1798890736402" alt="Jitesh P GitHub Stats" />
   </a>
   &nbsp;&nbsp;
   <a href="https://github.com/jitesh-0901">
-    <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jitesh-0901&layout=compact&theme=tokyonight&hide_border=false&bg_color=0D1117&border_color=30363D&title_color=FF2B12&text_color=E6EDF3&t=1798863304513" alt="Top Languages" />
+    <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jitesh-0901&layout=compact&theme=tokyonight&hide_border=false&bg_color=0D1117&border_color=30363D&title_color=FF2B12&text_color=E6EDF3&t=1798890736402" alt="Top Languages" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/jitesh-0901">
-    <img height="150" src="https://github-readme-streak-stats.herokuapp.com/?user=jitesh-0901&theme=dark&background=0D1117&border=30363D&stroke=FF2B12&ring=FF2B12&fire=FF2B12&currStreakNum=FF2B12&sideNums=E6EDF3&sideLabels=8B949E&dates=8B949E&t=1798863304513" alt="GitHub Streak" />
+    <img height="150" src="https://github-readme-streak-stats.herokuapp.com/?user=jitesh-0901&theme=dark&background=0D1117&border=30363D&stroke=FF2B12&ring=FF2B12&fire=FF2B12&currStreakNum=FF2B12&sideNums=E6EDF3&sideLabels=8B949E&dates=8B949E&t=1798890736402" alt="GitHub Streak" />
   </a>
 </p>
 
